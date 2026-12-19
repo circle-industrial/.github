@@ -1,4 +1,4 @@
-Completes circle-industrial/reference#
+Closes circle-industrial/reference#
 
 What:
 
